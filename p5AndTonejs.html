@@ -24,6 +24,11 @@
   <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.min.js"
     integrity="sha384-wfSDF2E50Y2D1uUdj0O3uMBJnjuUD4Ih7YwaYd1iqfktj0Uod8GCExl3Og8ifwB6"
     crossorigin="anonymous"></script>
+
+    <!-- p5 class and utils imports -->
+    <script src="libs/p5.min.js"></script>
+    <script src="cassette/JrScrollManager.js"></script>
+    <script src="waveform/SampleLine.js"></script>
 </head>
 
 <div id="lead-small">
@@ -191,22 +196,8 @@
 
 
 
-  <footer>
-    <div class="container">
-
-
-      <div class="row center">
-        <div class="SquareArea">
-          <div class="LilSquare"></div>
-          <div class="MedSquare"></div>
-          <div class="BigSquare"></div>
-          <div class="MedSquare"></div>
-          <div class="LilSquare"></div>
-          <div class="SunLine"></div>
-        </div>
-      </div>
-    </div>
-  </footer>
+  <canvas id="waveform"></canvas>
+  <script src="waveform/sketch.js"></script>
   <!-- End footer -->
 
   <!-- Global site tag (gtag.js) - Google Analytics -->
