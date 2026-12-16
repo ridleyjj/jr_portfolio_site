@@ -817,6 +817,8 @@ footer {
   .vtimeline-content {
     margin-left: 70px
   }
+
+
 }
 
 @media only screen and (max-width: 992px) {
@@ -847,6 +849,10 @@ footer {
 
   #about p {
     text-align: left
+  }
+  #contact-form {
+    width: auto;
+    min-width: 80vw
   }
 }
 
