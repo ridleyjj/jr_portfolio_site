@@ -12,6 +12,7 @@ var glideOptions = {
         },
     },
     gap: '150px',
+    keyboard: 'true'
 };
 
 glide = new Glide('.glide', glideOptions);
