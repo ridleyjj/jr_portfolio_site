@@ -342,9 +342,9 @@ footer {
 }
 
 #lead-content h2 {
-  color: #563de4;
+  color: #ffffff;
   font-weight: 500;
-  font-size: 2.25em;
+  font-size: 1em;
   margin-bottom: 15px
 }
 
@@ -689,8 +689,14 @@ footer {
 
 #contact {
   padding: 50px 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
   background: #4c9ee7;
-  text-align: center
+  text-align: center;
+  height: calc(100vh - 130px);
+  min-height: 420px;
 }
 
 #contact h2 {
@@ -701,7 +707,8 @@ footer {
 
 #contact-form {
   max-width: 500px;
-  margin: 0 auto
+  margin: 0 auto;
+  width: 500px;
 }
 
 #contact-form input,
@@ -915,7 +922,7 @@ footer {
 
 @media only screen and (max-width: 480px) {
   #lead {
-    height: 75vh;
+    height: 100vh;
     min-height: auto;
     max-height: auto;
     padding: 100px 15px

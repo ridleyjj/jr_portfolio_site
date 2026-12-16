@@ -31,12 +31,10 @@
   <script src="cassette/Cassette.js"></script>
   <script src="cassette/JrScrollManager.js"></script>
   <script src="cassette/JrUtils.js"></script>
-  <script src="waveform/SampleLine.js"></script>
 </head>
 
 <body>
   <script src="cassette/sketch.js"></script>
-  <script src="waveform/sketch.js"></script>
 
   <div id="mobile-menu-open" class="shadow-large">
     <i class="fa fa-bars" aria-hidden="true"></i>
@@ -48,13 +46,10 @@
     </div>
     <ul id="menu" class="shadow">
       <li>
-        <a href="#projects">Projects</a>
-      </li>
-      <li>
         <a class="no-scroll" href="./AboutMe.html">About</a>
       </li>
       <li>
-        <a href="#contact">Contact</a>
+        <a href="./Contact.html">Contact</a>
       </li>
       <li>
         <a class="no-scroll" href="CV_JackRidley_2026.pdf">CV</a>
@@ -65,275 +60,27 @@
 
   <div id="lead">
     <div id="lead-content">
-      <h1>Jack Ridley</h1>
+      <!-- <h1>Jack Ridley</h1> -->
       <canvas id="cassette"></canvas>
+      <div class="main-sections-menu">
+        <ul>
+          <li class="btn-main">
+            <a class="main-page-link" href="./Plugins.html">Plugins</a>
+          </li>
+          <li class="btn-main">
+            <a class="main-page-link" href="./ScarsOfHonor.html">Games</a>
+          </li>
+          <li class="btn-main">
+            <a class="main-page-link" href="./leapmotion.html">Interaction</a>
+          </li>
+        </ul>
+        </div>
     </div>
     <!-- End #lead-content -->
     <div id="lead-overlay"></div>
     <!-- End #lead-down -->
   </div>
   <!-- End #lead -->
-
-  <!-- video demo start -->
-  <!-- <div class="container" style="margin-top: 3rem">
-    <div class="centered video-demo" >
-      <iframe title="Youtube Video Player" src="https://www.youtube.com/embed/UYfTcoTCXBo?si=jmC4AvRF_KIa4G_h" frameborder="0" allowfullscreen></iframe>
-    </div>
-  </div> -->
-  <!-- video demo end -->
-
-  <!-- Portfolio -->
-  <div id="projects">
-    <div class="awesome-portfolio-area fix">
-      <!-- <div class="container">
-        <h2 class="heading">Projects</h2>
-      </div> -->
-      <!-- awesome-portfolio start -->
-      <div class="container">
-        <div class="awesome-portfolio">
-          <div class="awesome-portfolio-menu">
-            <ul>
-              <li class="filter active" data-filter="all">
-                <button type="button" class="btn btn-outline-primary">
-                  All
-                </button>
-              </li>
-              <li class="filter" data-filter=".game">
-                <button class="btn btn-outline-primary">Games</button>
-              </li>
-              <li class="filter" data-filter=".plugin">
-                <button class="btn btn-outline-primary">Plugins</button>
-              </li>
-              <li class="filter" data-filter=".pi">
-                <button class="btn btn-outline-primary">Physical Interaction</button>
-              </li>
-              <!-- <li class="filter" data-filter=".web">
-                <button class="btn btn-outline-primary">Web Design</button>
-              </li> -->
-            </ul>
-          </div>
-
-          <div class="awesome-portfolio-content" id="MixItUp68DC04">
-            <!-- single-awesome-portfolio start -->
-            <div class="single-awesome-portfolio mix all flat game" style="display: inline-block;">
-              <a href="./ScarsOfHonor.html">
-                <div class="awesome-img" style="background-image: url('./images/soh-thumbnail.png');"></div>
-                <div class="awesome-info">
-                  <h3>Scars of Honor MMORPG</h3>
-                  <p>
-                    I am currently working as the Audio Programmer for Scars of Honor, a free-to-play MMORPG currently in development by Beast Burst Entertainment. 
-                  </p>
-                </div>
-              </a>
-            </div>
-            <!-- single-awesome-portfolio end -->
-
-            <!-- single-awesome-portfolio start -->
-            <div class="single-awesome-portfolio mix all flat plugin" style="display: inline-block;">
-              <a href="./MultiFaderDrone.html">
-                <div class="awesome-img" style="background-image: url('./images/Drone_UI_Light_thumbnail.png');"></div>
-                <div class="awesome-info">
-                  <h3>Multi Fader Drone Plugin</h3>
-                  <p>
-                    Drone Synthesiser made with the JUCE Framework. I wanted to make a fun GUI with JUCE so I created an animated visualiser for the drone.
-                  </p>
-                </div>
-              </a>
-            </div>
-            <!-- single-awesome-portfolio end -->
-
-            <!-- single-awesome-portfolio start -->
-            <div class="single-awesome-portfolio mix all flat plugin" style="display: inline-block;">
-              <a href="./SoundOfLife.html">
-                <div class="awesome-img" style="background-image: url('./images/SoundOfLife_thumbnail.gif');"></div>
-                <div class="awesome-info">
-                  <h3>Sound of Life Plugin</h3>
-                  <p>
-                    MIDI Plugin made with the JUCE Framework. This plugin creates MIDI messages which are controlled by a grid that obeys the rules of Conway's Game of Life.
-                  </p>
-                </div>
-              </a>
-            </div>
-            <!-- single-awesome-portfolio end -->
-
-            <!-- single-awesome-portfolio start -->
-            <!-- <div class="single-awesome-portfolio mix all flat game" style="display: inline-block;">
-              <a href="https://ridleysound.itch.io/spherical-soundscape">
-                <div class="awesome-img" style="background-image: url('./images/SphericalSoundscapes.png');"></div>
-                <div class="awesome-info">
-                  <h3>Spherical Soundscapes</h3>
-                  <p>
-                    Solo project exploring interactive audio and generative sound. Built using Unity and Wwise. I used C# scripting in Unity to achieve all game behaviour.
-                  </p>
-                </div>
-              </a>
-            </div> -->
-            <!-- single-awesome-portfolio end -->
-
-            <!-- single-awesome-portfolio start -->
-            <div class="single-awesome-portfolio mix all flat plugin" style="display: inline-block;">
-              <a href="./MechanicalModelling.html">
-                <div class="awesome-img" style="background-image: url('./images/MechanicalModelling.png');"></div>
-                <div class="awesome-info">
-                  <h3>Mechanical Modelling Audio Plugin</h3>
-                  <p>
-                    Audio Plugin built using C++ in the JUCE framework. This plugin uses physical modelling principles to synthesise mechanical and engine sounds.
-                  </p>
-                </div>
-              </a>
-            </div>
-            <!-- single-awesome-portfolio end -->
-
-            <!-- single-awesome-portfolio start -->
-            <div class="single-awesome-portfolio mix all flat pi" style="display: inline-block;">
-              <a href="./leapmotion.html">
-                <div class="awesome-img" style="background-image: url('./images/PhysicalInteraction.gif');"></div>
-                <div class="awesome-info">
-                  <h3>Physical Interactions with LeapMotion</h3>
-                  <p>
-                    I used Unity and C# to create an interface application that connected LeapMotion data to Max/MSP. I then designed 10 distinct audio interactions for this set-up with the aim to create a joyful experience.
-                  </p>
-                </div>
-              </a>
-            </div>
-            <!-- single-awesome-portfolio end -->
-
-            <!-- single-awesome-portfolio start -->
-            <!-- <div class="single-awesome-portfolio mix all flat game" style="display: inline-block;">
-              <a href="https://vimeo.com/manage/videos/756923211/958bcb8ac8">
-                <div class="awesome-img" style="background-image: url('./images/LittleMermaid.png');"></div>
-                <div class="awesome-info">
-                  <h3>Little Mermaid Project</h3>
-                  <p>
-                    This was a project made with Unreal Engine 4 and Wwise where I took the role of Sound Designer, Audio Programmer, and Games Programmer.
-                  </p>
-                </div>
-              </a>
-            </div> -->
-            <!-- single-awesome-portfolio end -->
-
-            <!-- single-awesome-portfolio start -->
-            <!-- <div class="single-awesome-portfolio mix all flat web" style="display: inline-block;">
-              <a href="./p5AndTonejs.html">
-                <div class="awesome-img" style="background-image: url('./images/OrbGarden.png');"></div>
-                <div class="awesome-info">
-                  <h3>Experiments with p5.js and Tone.js</h3>
-                  <p>
-                    These are a series of artistic experiments I made using the p5 and Tone javascript libraries to create some fun audio visual interactions for the browser.
-                  </p>
-                </div>
-              </a>
-            </div> -->
-            <!-- single-awesome-portfolio end -->
-
-          </div>
-        </div>
-        <!-- awesome-portfolio end -->
-      </div>
-    </div>
-  </div>
-  <!-- End Portfolio -->
-
-  <canvas id="waveform"></canvas>
-
-  <!-- <div id="skills" class="background-alt">
-    <h2 class="heading">Tools</h2>
-    <ul>
-      <li>C++</li>
-      <li>JUCE</li>
-      <li>Python</li>
-      <li>TypeScript</li>
-      <li>JavaScript</li>
-      <li>HTML</li>
-      <li>CSS</li>
-      <li>Java</li>
-      <li>CI/CD</li> 
-      <li>Linux</li>
-      <li>Git</li>
-      <li>SQL</li>
-      <li>Angular</li>
-      <li>Docker</li>
-      <li>Figma</li>
-      <li>Agile</li>
-      <li>Max/MSP</li>
-      <li>PureData</li>
-      <li>Wwise</li>
-      <li>Unity</li>
-      <li>Unreal Engine</li>
-      <li>C#</li>
-      <li>Reaper</li>
-    </ul>
-  </div> -->
-  <!-- End #tools -->
-
-  <!-- <div id="education">
-    <h2 class="heading">Education</h2>
-    <div class="education-block">
-      <h3>University of Edinburgh</h3>
-      <span class="education-date">September 2020 - August 2022</span>
-      <h4>
-        1st MSc Sound Design
-      </h4>
-      <p>
-        Focused on the technical side of audio design. Designed interactive audio experiences, and used C++ to design audio plugins. My dissertation project:
-        <a href="../leapmotion.html">Designing Physical Sound Interactions</a>.
-      </p>
-    </div> -->
-    <!-- End .education-block -->
-    <!-- <div class="education-block">
-      <h3>Queen Mary University of London</h3>
-      <span class="education-date">September 2015 - June 2018</span>
-      <h4>
-        2:1 BA Drama
-      </h4>
-      <p>
-        Focused on performance art and experimental forms of theatre. This route led me into experimental sound art, and designing procedural sound systems for the stage.
-      </p>
-    </div> -->
-    <!-- End .education-block -->
-  <!-- </div> -->
-  <!-- End #education -->
-
-  <div id="contact">
-    <h2>Get in Touch</h2>
-    <div id="contact-form">
-      <form method="POST" action="https://formspree.io/f/mrgdkppp">
-        <input type="hidden" name="_subject" value="Contact request from personal website" />
-        <input type="email" name="_replyto" placeholder="Your email" required />
-        <textarea name="message" placeholder="Your message" required></textarea>
-        <button type="submit">Send</button>
-      </form>
-    </div>
-    <!-- End #contact-form -->
-  </div>
-  <!-- End #contact -->
-
-  <!-- <footer>
-    <div class="container">
-      <div class="row">
-        <div class="col-sm-12 social center">
-          <ul>
-            <li>
-              <a href="https://github.com/ridleyjj" target="_blank"><i class="fa fa-github"
-                  aria-hidden="true"></i></a>
-            </li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="row center">
-        <div class="SquareArea">
-          <div class="LilSquare"></div>
-          <div class="MedSquare"></div>
-          <div class="BigSquare"></div>
-          <div class="MedSquare"></div>
-          <div class="LilSquare"></div>
-          <div class="SunLine"></div>
-        </div>
-      </div>
-    </div>
-  </footer> -->
-  <!-- End footer -->
 
   <!-- Global site tag (gtag.js) - Google Analytics -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=UA-161204876-1"></script>
@@ -345,22 +92,6 @@
     gtag("js", new Date());
 
     gtag("config", "UA-161204876-1");
-  </script>
-
-  <script src="js/scripts.min.js"></script>
-  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/jquery.mixitup/latest/jquery.mixitup.min.js"></script>
-  <script>
-    $(function () {
-      $(".awesome-portfolio-content").mixItUp({
-        animation: {
-          duration: 250,
-          nudge: false,
-          reverseOut: false,
-          effects: "fade",
-        },
-      });
-    });
   </script>
 </body>
 

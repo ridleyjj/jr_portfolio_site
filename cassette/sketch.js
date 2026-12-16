@@ -43,7 +43,8 @@ const cassette_sketch = function(p) {
     scrollManager.tick();
 
     p.fill(bg.r, bg.g, bg.b);
-    cassette.draw(scrollManager.a);
+    // cassette.draw(scrollManager.a);
+    cassette.draw(0.5);
   }
 }
 

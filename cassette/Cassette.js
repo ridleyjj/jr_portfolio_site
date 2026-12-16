@@ -12,7 +12,7 @@ class Cassette {
     handwritingFont = "Caveat-VariableFont_wght";
     boldFont = "BowlbyOneSC-Regular";
     mainPrintFont = "Verdana";
-    labelName = "Software Developer";
+    labelName = "Jack Ridley - Audio Programmer";
 
     constructor(p, bg) {
         this.p = p;
@@ -105,8 +105,8 @@ class Cassette {
         this.p.line(this.x + this.width * 0.25, this.y + this.height * 0.23, this.x + this.width * 0.85, this.y + this.height * 0.23);
         this.p.noStroke();
         this.p.fill(45, 50, 170);
-        this.p.textFont(this.handwritingFont, this.height * 0.125);
-        this.p.text(this.labelName, this.x + this.width * 0.29, this.y + this.height * 0.22);
+        this.p.textFont(this.handwritingFont, this.height * 0.09);
+        this.p.text(this.labelName, this.x + this.width * 0.23, this.y + this.height * 0.22);
         this.p.pop();
 
         // cutaways

@@ -1,7 +1,7 @@
 const waveform_sketch = function(p) {
   var buffer = []
   var lineWidth = 3;
-  var canvasHeightWaveform = 250;
+  var canvasHeightWaveform = 120;
   var scrollManagerWave;
   var canvasElementWave;
   var prevWidth;
@@ -47,7 +47,8 @@ const waveform_sketch = function(p) {
 
     p.background(255, 255, 255);
 
-    let a = Math.min(8, Math.abs(scrollManagerWave.a) * 30);
+    // let a = Math.min(8, Math.abs(scrollManagerWave.a) * 30);
+    let a = 3;
 
     buffer.forEach((sample) => {
       sample.update(a);
