@@ -9,8 +9,10 @@
         margin-block: 1rem;
         width: 100%;
         iframe {
-            width: 560px;
-            height: 315px;
+            width: 100%;
+            height: 100%;
+            max-width: 560px;
+            max-height: 315px;
         }
     }
 }
@@ -136,13 +138,19 @@
 
 #mobile-only-section-menu {
     display: flex;
-    justify-content: left;
-    align-items: center;
-    flex-direction: row;
+    justify-content: center;
+    align-items: start;
+    flex-direction: column;
     margin-top: 2rem;
-    margin-inline: 1rem;
+    padding: 1rem;
     background-color: #eee;
     border-radius: 0.25rem;
+    width: 95vw;
+}
+
+#mobile-only-section-menu h3 {
+    /* display: none; */
+    font-weight: 300;
 }
 
 #mobile-only-section-menu ul {
@@ -154,9 +162,88 @@
     margin-top: 1rem;
 }
 
+#desktop-only-section-menu {
+    display: none;
+    justify-content: center;
+    align-items: start;
+    flex-direction: column;
+    padding: 1rem;
+    /* background-color: #eee; */
+    border-radius: 0.25rem;
+    width: 95vw;
+}
+
+#desktop-only-section-menu h3 {
+    font-weight: 300;
+}
+
+#desktop-only-section-menu ul {
+    list-style-type:disc;
+    padding-inline: 2rem;
+}
+
+#desktop-only-section-menu ul li {
+    margin-top: 1rem;
+}
+
 
 @media only screen and (min-width: 769px) {
     #mobile-only-section-menu {
         display: none;
     }
+    #desktop-only-section-menu {
+        display: flex;
+    }
+
+    #scars-of-honor-body .desktop-scrollable {
+        height: 70vh;
+        overflow: scroll;
+        scrollbar-color: #ccc #ffffff;
+    }
+
+    .desktop-hidden {
+        display: none;
+    }
+}
+
+@media only screen and (max-width: 768px) {
+    #scars-of-honor-body {
+        padding: 2rem 15px;
+        border-bottom: 1px solid #dcd9d9;
+        display: grid;
+    }
+    
+    .mobile-hidden {
+        display: none;
+    }
+}
+
+#scars-of-honor-body {
+  padding: 2rem 15px;
+  border-bottom: 1px solid #dcd9d9;
+  display: grid;
+  height: 70vh;
+}
+
+
+
+#scars-of-honor-body .img-container {
+  grid-row: 1;
+  grid-column: 1;
+  padding: 1rem 5rem;
+  /* min-width: 200px; */
+}
+
+#scars-of-honor-body .text-container {
+  grid-row: 1;
+  grid-column: 2;
+}
+
+#scars-of-honor-body h2 {
+  color: #374054
+}
+
+#scars-of-honor-body p {
+  color: #74808a;
+  margin: 0
 }

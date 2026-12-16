@@ -64,38 +64,51 @@
         <a class="no-scroll" href="./index.html">Home</a>
       </li>
       <li>
-        <a href="#about">Project Description</a>
+        <a href="./AboutMe.html">About</a>
       </li>
       <li>
-        <a href="#water-system">Water System</a>
+        <a href="./Contact.html">Contact</a>
       </li>
       <li>
-        <a href="#wwise-scripts">Wwise Scripts</a>
-      </li>
-      <li>
-        <a href="#footstep-detector">Footstep Detector</a>
+        <a href="./CV_JackRidley_2026.pdf">CV</a>
       </li>
     </ul>
   </header>
   <!-- End header -->
 
-  <div id="mobile-only-section-menu">
-    <!-- <h3>Sections</h3> -->
-    <ul >
-      <li><a href="#water-system">Water System</a></li>
-      <li><a href="#wwise-scripts">Wwise Scripts</a></li>
-      <li><a href="#footstep-detector">Footstep Detector</a></li>
-    </ul>
+  <div class="container centered desktop-hidden">
+    <div id="mobile-only-section-menu">
+      <h3>Contents</h3>
+      <ul >
+        <li><a href="#project-description">Project Description</a></li>
+        <li><a href="#water-system">Water System</a></li>
+        <li><a href="#wwise-scripts">Wwise Scripts</a></li>
+        <li><a href="#footstep-detector">Footstep Detector</a></li>
+      </ul>
+    </div>
   </div>
+  
 
   <!-- Start #about -->
-  <div id="about" style="border-bottom:none;">
+  <div id="scars-of-honor-body">
     <div class="container">
-      <div class="row">
-        <div class="col-md-4">
-          <h2 class="heading">Project Description</h2>
+      <div class="row" >
+        <div class="col-md-4 mobile-hidden">
+          <div class="container centered mobile-hidden">
+            <div id="desktop-only-section-menu">
+              <h3>Contents</h3>
+              <ul>
+                <li><a href="#project-description">Project Description</a></li>
+                <li><a href="#water-system">Water System</a></li>
+                <li><a href="#wwise-scripts">Wwise Scripts</a></li>
+                <li><a href="#footstep-detector">Footstep Detector</a></li>
+              </ul>
+            </div>
+          </div>
         </div>
-        <div class="col-md-8">
+        <div class="col-md-8 desktop-scrollable">
+
+          <h3 id="project-description" class="sub-heading">Project Description</h3>
           <p>
             Scars of Honor is a free-to-play, no pay-to-win MMORPG currently in development by Beast Burst Entertainment.
             <br/>
@@ -116,22 +129,9 @@
             <br/>
             More information and updates are available on the <a href="https://www.scarsofhonor.com/">Scars of Honor website</a>.
           </p>
-        </div>
-      </div>
-    </div>
-  </div>
-  <!-- End #about -->
 
-  <!-- Start #highlights -->
-  <div id="highlights" style="border-bottom:none;">
-    <div class="container">
-      <div class="row">
-        <div class="col-md-4">
-          <h2 class="heading">Audio System Highlights</h2>
-        </div>
+          <br><br>
 
-        <div class="col-md-8">
-          
           <!-- Water system start -->
           <h3 id="water-system" class="sub-heading">Ambient Water System</h3>
           <p>
@@ -164,6 +164,8 @@
             </div>
           </p>
           <!-- Water system end -->
+          
+          <br><br>
 
           <!-- Wwise Scripts start -->
           <h3 id="wwise-scripts" class="sub-heading">Wwise Scripts</h3>
@@ -182,7 +184,9 @@
             </ul>
           </p>
           <!-- Wwise scripts end -->
-
+          
+          <br><br>
+          
           <!-- Footstep Detector start -->
           <h3 id="footstep-detector" class="sub-heading">Footstep Detector</h3>
           <p>
@@ -204,14 +208,13 @@
           <!-- Footstep Detector end -->
 
         </div>
-
       </div>
     </div>
   </div>
-  <!-- End #highlights -->
+  <!-- End #about -->
 
-  <canvas id="waveform"></canvas>
-  <script src="waveform/sketch.js"></script>
+  <!-- <canvas id="waveform"></canvas>
+  <script src="waveform/sketch.js"></script> -->
   <!-- End footer -->
 
   <!-- Global site tag (gtag.js) - Google Analytics -->
