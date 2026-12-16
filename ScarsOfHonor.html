@@ -31,6 +31,7 @@
   <script src="libs/p5.min.js"></script>
   <script src="cassette/JrScrollManager.js"></script>
   <script src="waveform/SampleLine.js"></script>
+
 </head>
 
 <div id="lead-small">
@@ -66,11 +67,26 @@
         <a href="#about">Project Description</a>
       </li>
       <li>
-        <a href="#highlights">Highlights</a>
+        <a href="#water-system">Water System</a>
+      </li>
+      <li>
+        <a href="#wwise-scripts">Wwise Scripts</a>
+      </li>
+      <li>
+        <a href="#footstep-detector">Footstep Detector</a>
       </li>
     </ul>
   </header>
   <!-- End header -->
+
+  <div id="mobile-only-section-menu">
+    <!-- <h3>Sections</h3> -->
+    <ul >
+      <li><a href="#water-system">Water System</a></li>
+      <li><a href="#wwise-scripts">Wwise Scripts</a></li>
+      <li><a href="#footstep-detector">Footstep Detector</a></li>
+    </ul>
+  </div>
 
   <!-- Start #about -->
   <div id="about" style="border-bottom:none;">
@@ -117,7 +133,7 @@
         <div class="col-md-8">
           
           <!-- Water system start -->
-          <h3 class="sub-heading">Ambient Water System</h3>
+          <h3 id="water-system" class="sub-heading">Ambient Water System</h3>
           <p>
             I created a custom system for controlling the ambient sounds of bodies of water in the game, so that they would spatialise acurately whilst only requiring a single audio emitter for all ambient water sounds in the game.
             <br/>
@@ -150,7 +166,7 @@
           <!-- Water system end -->
 
           <!-- Wwise Scripts start -->
-          <h3 class="sub-heading">Wwise Scripts</h3>
+          <h3 id="wwise-scripts" class="sub-heading">Wwise Scripts</h3>
           <p>
             In order to optimise our workflows within the Wwise Authoring Tool, I created some custom <b>python scripts to automate certain actions</b>.
             <br/>
@@ -168,7 +184,7 @@
           <!-- Wwise scripts end -->
 
           <!-- Footstep Detector start -->
-          <h3 class="sub-heading">Footstep Detector</h3>
+          <h3 id="footstep-detector" class="sub-heading">Footstep Detector</h3>
           <p>
             Another tool that I made for the project was a Footstep Detector written in <b>C# to be used within the Unity Editor</b> for automating the process of adding footstep animation events to animation files.
             <br/>

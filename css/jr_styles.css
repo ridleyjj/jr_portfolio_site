@@ -133,3 +133,30 @@
     /* background: #aaa; */
     text-decoration: underline;
 }
+
+#mobile-only-section-menu {
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    flex-direction: row;
+    margin-top: 2rem;
+    margin-inline: 1rem;
+    background-color: #eee;
+    border-radius: 0.25rem;
+}
+
+#mobile-only-section-menu ul {
+    list-style-type:disc;
+    padding-inline: 2rem;
+}
+
+#mobile-only-section-menu ul li {
+    margin-top: 1rem;
+}
+
+
+@media only screen and (min-width: 769px) {
+    #mobile-only-section-menu {
+        display: none;
+    }
+}

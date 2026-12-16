@@ -895,6 +895,12 @@ footer {
     display: none
   }
 
+  #about {
+    padding: 2rem 15px;
+    border-bottom: 1px solid #dcd9d9;
+    display: grid;
+  }
+
   .education-block h3,
   .education-block span {
     float: none
