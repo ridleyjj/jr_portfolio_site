@@ -2,8 +2,11 @@ class Cassette {
 
     p;
 
-    height = 200;
-    width = this.height * 1.6;
+    baseHeight = 125;
+    widthModifier = 1.6;
+
+    height = 125; // original 200
+    width = this.height * this.widthModifier;
     padding = this.height * 0.06;
     cornerCircleSize = this.height * 0.04;
     strokeWeight = this.height * 0.02;
@@ -14,27 +17,123 @@ class Cassette {
     mainPrintFont = "Verdana";
     labelName = "Jack Ridley - Audio Programmer";
 
-    constructor(p, bg) {
+    colourSchemes = {
+        'a': {
+            colourA: { r: 222, g: 81, b: 20 }, // main body colour
+            colourB: { r: 240, g: 195, b: 72 }, // paper colour
+        },
+        'b': {
+            colourA: { r: 217, g: 145, b: 186 }, // main body colour
+            colourB: { r: 20, g: 180, b: 100 }, // paper colour
+        },
+        'c': {
+            colourA: { r: 255, g: 207, b: 153 }, // main body colour
+            colourB: { r: 228, g: 191, b: 183 }, // paper colour
+        }
+    };
+
+    colourA;
+    colourB;
+    colourC = { r: 45, g: 50, b: 170}; // pen colour
+
+    labelWidthOffset = 0.23;
+    textSize = 0.09;
+
+    // orange
+    // colourA = { r: 222, g: 81, b: 20}; // main body colour
+    // colourB = { r: 240, g: 195, b: 72}; // paper colour
+    // colourC = { r: 45, g: 50, b: 170}; // pen colour
+
+    // purple
+    // colourA = { r: 111, g: 81, b: 172}; // main body colour
+    // colourB = { r: 20, g: 180, b: 100}; // paper colour
+    // colourC = { r: 45, g: 50, b: 170}; // pen colour
+
+    // beige
+    // colourA = { r: 255, g: 207, b: 153}; // main body colour
+    // colourB = { r: 228, g: 191, b: 183}; // paper colour
+    // colourC = { r: 45, g: 50, b: 170}; // pen colour 
+
+    // pink
+    // colourA = { r: 217, g: 145, b: 186}; // main body colour
+    // colourB = { r: 140, g: 174, b: 104}; // paper colour
+    // colourC = { r: 45, g: 50, b: 170}; // pen colour
+
+    // green
+    // colourA = { r: 140, g: 174, b: 104}; // main body colour
+    // colourB = { r: 217, g: 145, b: 186}; // paper colour
+    // colourC = { r: 45, g: 50, b: 170}; // pen colour
+
+    scheme;
+    constructor(p, bg, scheme, text, textOffset = 0.23, fontSize = 0.09) {
         this.p = p;
-        this.setCassettePosition(p.width / 2, p.height / 2);
+        this.setCassettePosition();
         this.bg = bg;
+        let chosenScheme = this.colourSchemes[scheme];
+        this.colourA = chosenScheme.colourA;
+        this.colourB = chosenScheme.colourB;
+        this.labelName = text;
+        this.labelWidthOffset = textOffset;
+        this.textSize = fontSize;
+        this.scheme = scheme;
+
+        this.setIsMouseOver();
     }
 
-    setCassettePosition(x, y) {
-        this.x = x - this.width / 2;
-        this.y = y - this.height / 2;
+    setCassettePosition() {
+        if (this.isMouseOver) {
+            this.height = this.baseHeight * 1.01;
+        } else {
+            this.height = this.baseHeight;
+        }
+        this.width = this.height * this.widthModifier;
+
+        this.x = (this.p.width / 2) - this.width / 2;
+        this.y = (this.p.height / 2) - this.height / 2;
+
+        this.padding = this.height * 0.06;
+        this.cornerCircleSize = this.height * 0.04;
+        this.strokeWeight = this.height * 0.02;
+
         this.rightX = this.x + this.width - this.padding;
         this.leftX = this.x + this.padding;
         this.topY = this.y + this.padding;
         this.bottomY = this.y + this.height - this.padding;
     }
 
-    draw(acceleration) {
+    isMouseOver = false;
+
+    setIsMouseOver(hasFocus) {
+        let isMouseOver = hasFocus;
+        if (this.p.mouseX < this.p.width - this.padding && this.p.mouseX > this.padding) {
+            if (this.p.mouseY < this.p.height - this.padding && this.p.mouseY > this.padding) {
+                isMouseOver = true;
+            }
+        }
+
+        this.isMouseOver = isMouseOver;
+
+        this.setCassettePosition();
+    }
+
+    updateSizes() {
+        
+    }
+
+    draw() {
+        // clear
+        this.p.push()
+        this.p.stroke(this.bg.r, this.bg.g, this.bg.b);
+        this.p.fill(this.bg.r, this.bg.g, this.bg.b);
+        this.p.rect(0, 0, this.p.width, this.p.height);
+        this.p.pop();
+
+        let acceleration = this.isMouseOver ? 0.5 : 0;
         // stroke weight calibrated to 4 for height of 200 - may adjust this later
         this.p.strokeWeight(this.strokeWeight);
 
         // main body
-        this.p.fill(222, 81, 20);
+        this.p.fill(this.colourA.r, this.colourA.g, this.colourA.b);
         this.p.rect(this.x, this.y, this.width, this.height, 5);
 
         // TODO - clean up this drawing logic
@@ -85,7 +184,7 @@ class Cassette {
         this.p.endShape(this.p.CLOSE);
 
         this.p.push();
-        this.p.fill(240, 195, 72);
+        this.p.fill(this.colourB.r, this.colourB.g, this.colourB.b);
         this.p.noStroke();
         this.p.rect(this.x + this.width * 0.05 + this.strokeWeight * 0.5, this.y + this.height * 0.3, this.width * 0.9 - this.strokeWeight, this.height * 0.4 - this.strokeWeight * 0.5);
         this.p.pop();
@@ -104,9 +203,9 @@ class Cassette {
         this.p.line(this.x + this.width * 0.25, this.y + this.height * 0.15, this.x + this.width * 0.85, this.y + this.height * 0.15);
         this.p.line(this.x + this.width * 0.25, this.y + this.height * 0.23, this.x + this.width * 0.85, this.y + this.height * 0.23);
         this.p.noStroke();
-        this.p.fill(45, 50, 170);
-        this.p.textFont(this.handwritingFont, this.height * 0.09);
-        this.p.text(this.labelName, this.x + this.width * 0.23, this.y + this.height * 0.22);
+        this.p.fill(this.colourC.r, this.colourC.g, this.colourC.b);
+        this.p.textFont(this.handwritingFont, this.height * this.textSize);
+        this.p.text(this.labelName, this.x + this.width * this.labelWidthOffset, this.y + this.height * 0.22);
         this.p.pop();
 
         // cutaways

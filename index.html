@@ -29,12 +29,15 @@
   <!-- p5 class and utils imports -->
   <script src="libs/p5.min.js"></script>
   <script src="cassette/Cassette.js"></script>
+  <script src="cassette/CassetteSketchTemplate.js"></script>
   <script src="cassette/JrScrollManager.js"></script>
   <script src="cassette/JrUtils.js"></script>
 </head>
 
 <body>
   <script src="cassette/sketch.js"></script>
+  <script src="cassette/sketchB.js"></script>
+  <script src="cassette/sketchC.js"></script>
 
   <div id="mobile-menu-open" class="shadow-large">
     <i class="fa fa-bars" aria-hidden="true"></i>
@@ -46,13 +49,13 @@
     </div>
     <ul id="menu" class="shadow">
       <li>
-        <a class="no-scroll" href="./AboutMe.html">About</a>
+        <a class="no-scroll" href="./AboutMe.html" aria-label="Go to About Me page">About</a>
       </li>
       <li>
-        <a class="no-scroll" href="./Contact.html">Contact</a>
+        <a class="no-scroll" href="./Contact.html" aria-label="Go to Contact page">Contact</a>
       </li>
       <li>
-        <a class="no-scroll" href="CV_JackRidley_2026.pdf">CV</a>
+        <a class="no-scroll" href="CV_JackRidley_2026.pdf" aria-label="Go to CV">CV</a>
       </li>
     </ul>
   </header>
@@ -60,20 +63,12 @@
 
   <div id="lead">
     <div id="lead-content">
-      <!-- <h1>Jack Ridley</h1> -->
-      <canvas id="cassette"></canvas>
+      <h1>Jack Ridley</h1>
+      <br><br>
       <div class="main-sections-menu">
-        <ul>
-          <li class="btn-main">
-            <a class="main-page-link" href="./Plugins.html">Plugins</a>
-          </li>
-          <li class="btn-main">
-            <a class="main-page-link" href="./ScarsOfHonor.html">Games</a>
-          </li>
-          <li class="btn-main">
-            <a class="main-page-link" href="./leapmotion.html">Interactive</a>
-          </li>
-        </ul>
+        <a id="cassette-container" tabindex="0" href="./Plugins.html" aria-label="Go to Plugins page"><canvas id="cassette"></canvas></a>
+        <a id="cassetteB-container" tabindex="0" href="./ScarsOfHonor.html" aria-label="Go to Games page"><canvas id="cassetteB"></canvas></a>
+        <a id="cassetteC-container" tabindex="0" href="./leapmotion.html" aria-label="Go to Interactive page"><canvas id="cassetteC"></canvas></a>
       </div>
     </div>
     <!-- End #lead-content -->

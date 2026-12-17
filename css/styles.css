@@ -318,6 +318,24 @@ footer {
   text-align: center
 }
 
+@media only screen and (max-height: 670px) {
+  #lead-content {
+    top: 60%;
+  }
+}
+
+@media only screen and (max-height: 580px) {
+  #lead-content {
+    top: 65%;
+  }
+}
+
+@media only screen and (max-height: 520px) {
+  #lead-content {
+    top: 70%;
+  }
+}
+
 #lead-content h1,
 #lead-content h2 {
   margin: 0
