@@ -48,7 +48,12 @@ const waveform_sketch = function(p) {
     p.background(255, 255, 255);
 
     // let a = Math.min(8, Math.abs(scrollManagerWave.a) * 30);
-    let a = 3;
+    let a = 0;
+    if (p.mouseX > 0 && p.mouseX < p.width &&
+      p.mouseY > 0 && p.mouseY < p.height
+    ) {
+      a = 1.5
+    }
 
     buffer.forEach((sample) => {
       sample.update(a);
